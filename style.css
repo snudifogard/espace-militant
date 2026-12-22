@@ -549,3 +549,7 @@ dialog form > button.red {
   }
 }
 .login form label{margin:18px 0 8px}.login input{margin-top:5px}.login #forgot{font-size:14px;color:#95142a;border:0}.login #feedback{font-size:14px}.login button:disabled{opacity:.6}
+[hidden]{display:none!important}
+details{margin:14px 0;padding:12px;background:#fff;border:1px solid var(--line);border-radius:12px}summary{cursor:pointer;font-weight:650} .entry,.seq{border-bottom:1px solid var(--line);padding:10px 0}.seq{display:flex;align-items:center;gap:4px}.seq span{flex:1}.seq button{padding:9px} .hero button{color:#861226}.hero .tools{margin-bottom:0}.tools select,.tools label{max-width:100%;min-width:0}.tools select{max-width:min(310px,100%)}.panel .row span:first-child{min-width:0;overflow-wrap:anywhere}.end{max-width:40%;white-space:normal}.panel{overflow-wrap:anywhere}.row{width:100%;text-align:left}.panel.scroll{overflow:auto}dialog small{margin-top:5px}.metric{overflow-wrap:anywhere}.login .brand small{font-size:10px}
+@media(max-width:900px){nav button{justify-content:center;min-width:0}.tools label{min-width:0}.tools select{width:100%}.panel.scroll{max-width:90vw}.row .end{max-width:34%}}
+.selectrow{display:flex;align-items:center;border-bottom:1px solid var(--line)}.selectrow label{padding:10px 0 10px 8px;flex-shrink:0}.selectrow button{flex:1;min-width:0;border-bottom:0}.selectrow input{margin:0}.hero .tools button{background:#fff;margin-top:3px}.tools label select{width:100%}
