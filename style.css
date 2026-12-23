@@ -591,3 +591,23 @@ button:focus-visible,a:focus-visible,input:focus-visible,select:focus-visible,su
  .tools:has([name=term]) label{flex:1 1 43%;max-width:100%;margin:1px 0}
  .tools:has([name=term]) label:first-child{flex-basis:100%}
 }
+
+/* Rappels et pilotage */
+.pills{display:flex;flex-wrap:wrap;gap:7px;margin:12px 0}
+.pills button{border-radius:24px;padding:9px 15px;font-size:14px;min-height:42px}
+.pills .on{background:#97152a;border-color:#97152a;color:white}
+.taskGrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(345px,100%),1fr));gap:13px;margin:18px 0}
+.task31{min-width:0;background:white;border-radius:17px;border:1px solid #e1e4e9;padding:18px;margin:12px 0;overflow-wrap:anywhere;box-shadow:0 2px 6px #11172c04}
+.taskGrid .task31{margin:0;display:flex;flex-direction:column;align-items:stretch}
+.taskTop,.taskName{display:flex;justify-content:space-between;align-items:center;gap:8px}
+.taskName{text-align:left;font-size:18px;font-weight:720;letter-spacing:-.3px;background:transparent;border:0;padding:9px 0;color:#202633;width:100%}
+.taskName:hover{color:var(--red);background:transparent}
+.task31 .tools{padding-top:14px;margin:auto 0 0;gap:6px}
+.task31 .tools>*{font-size:14px;padding:10px;flex:auto}
+.task31 .wrap{font-size:14px;margin:9px 0 0}
+.state.late31{color:#a4162a;background:#ffe4e7}
+.task31 progress,dialog progress{width:100%;height:9px;accent-color:#147357}
+#boardFilters label{flex:1 1 155px;max-width:100%}
+#boardFilters select{width:100%}
+#boardFilters .tools{align-items:flex-end}
+@media(max-width:600px){.pills{gap:5px}.pills button{font-size:13px;padding:8px 11px}.task31{padding:14px}.task31 .tools>*{font-size:13px;padding:10px 6px}}
