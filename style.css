@@ -637,3 +637,11 @@ dialog .years321 header button{font-size:.8rem;color:#99132b;border:0;min-height
 #years321 .stamp321 small{color:#394857;font-size:11px;line-height:1.2;margin:0}
 #years321 button.stamp321{cursor:pointer;background:white;border-color:#c3cbd7;box-shadow:0 2px 3px #1622380b}
 #years321 button.stamp321:is(:hover,:focus-visible){outline:2px solid #ac1528;outline-offset:1px}
+/* Une seule colonne pour les trois années civiles. */
+.rowYears{display:grid;grid-template-columns:repeat(3,36px);gap:3px;justify-items:center;align-items:center;width:114px;margin-inline:auto}
+th.yearHeading{text-align:center;padding-block:6px;line-height:1.35}
+.yearHeading span{font-size:11px;color:#516073;font-variant-numeric:tabular-nums}
+td .rowYears span{display:grid;place-items:center;width:22px;height:22px;border-radius:50%;font:700 14px/1 system-ui}
+.rowYears .positive{color:white;background:#087753}
+.rowYears .negative{color:white;background:#b12439}
+.rowYears .neutral{color:#394857;background:#e4e9ef}
