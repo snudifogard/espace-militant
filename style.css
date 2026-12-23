@@ -665,3 +665,9 @@ td .rowYears span{display:grid;place-items:center;width:22px;height:22px;border-
 .wrow33 .tools .tools{display:contents}
 #view .back331,#view tr.back331>td{background-color:#fff1d2}
 #view .back331:not(tr),#view tr.back331>td:first-child{box-shadow:inset 4px 0 #b51230}
+#refRights34{min-width:0;margin:16px 0;padding:14px;border:1px solid var(--line);border-radius:12px}
+#refRights34 legend{font-weight:700}
+#refRights34 .grid{margin:12px 0;gap:6px}
+#refRights34 .check{margin:0;padding:7px 0}
+#refRights34>.check{border-top:1px solid var(--line);padding-top:12px}
+@media(max-width:365px){nav:has(button:nth-child(6)) button{font-size:10px}}
