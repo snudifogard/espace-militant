@@ -663,3 +663,5 @@ td .rowYears span{display:grid;place-items:center;width:22px;height:22px;border-
 @media(max-width:600px){.wtabs33{grid-template-columns:repeat(2,minmax(0,1fr))}.w33:last-child{grid-column:span 2;flex-direction:row;align-items:center;gap:12px}.wrow33>div{width:100%}.wrow33 .tools{display:flex;flex-wrap:wrap}.w33{font-size:13px;padding:10px}}
 .wtabs33+.hint{margin:14px 0}
 .wrow33 .tools .tools{display:contents}
+#view .back331,#view tr.back331>td{background-color:#fff1d2}
+#view .back331:not(tr),#view tr.back331>td:first-child{box-shadow:inset 4px 0 #b51230}
