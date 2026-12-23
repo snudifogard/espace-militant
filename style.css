@@ -611,3 +611,16 @@ button:focus-visible,a:focus-visible,input:focus-visible,select:focus-visible,su
 #boardFilters select{width:100%}
 #boardFilters .tools{align-items:flex-end}
 @media(max-width:600px){.pills{gap:5px}.pills button{font-size:13px;padding:8px 11px}.task31{padding:14px}.task31 .tools>*{font-size:13px;padding:10px 6px}}
+.info32{background:#f7f8fa;border:1px solid #e1e4e9;padding:14px;border-radius:14px;margin:12px 0;overflow-wrap:anywhere}
+.info32 h3,.info32 p{margin:6px 0}
+.more32{margin:4px 0 12px;width:100%}
+.more32 summary{color:#982039;padding:10px 0}
+dialog form>button.red{position:sticky;bottom:0;z-index:5;box-shadow:0 6px 0 8px white,0 -6px 14px #0001}
+dialog form{padding-bottom:6px}
+dialog details summary{padding:9px 0;cursor:pointer}
+dialog input,dialog label,dialog form{min-width:0;max-width:100%}
+dialog *{overflow-wrap:anywhere}
+dialog progress{accent-color:#ac1528}
+dialog:has(.compare32){width:min(94vw,800px)}
+.compare32{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+@media(max-width:600px){dialog form>button.red{min-height:48px}#view .tiles{gap:9px}.info32 .tools>*{flex:1 1 auto}}
