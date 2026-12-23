@@ -555,3 +555,39 @@ details{margin:14px 0;padding:12px;background:#fff;border:1px solid var(--line);
 .selectrow{display:flex;align-items:center;border-bottom:1px solid var(--line)}.selectrow label{padding:10px 0 10px 8px;flex-shrink:0}.selectrow button{flex:1;min-width:0;border-bottom:0}.selectrow input{margin:0}.hero .tools button{background:#fff;margin-top:3px}.tools label select{width:100%}
 .locked #app,.locked dialog{visibility:hidden}
 [hidden]{display:none!important}.picker,fieldset{min-width:0;background:#f6f7fa;padding:12px 14px;border:1px solid var(--line);border-radius:14px;margin:12px 0}.picker label{margin:0 0 7px}.picker select,.picker input{width:100%;min-width:0}.picker small{color:#8e152b}.check{gap:9px}fieldset legend{font-weight:bold}fieldset .check{margin:8px 0}fieldset input{flex-shrink:0}dialog select{max-width:100%}
+
+/* Espace militant 3 */
+body{background:#f5f6f8;color:#202633;--red:#b10e29;--line:#e1e4e9}
+.context{color:#576274;margin:-6px 0 20px;font-size:14px;overflow-wrap:anywhere}
+.context span,.state{font-size:12px;font-weight:700;display:inline-block;background:#ffeaef;color:#a01732;border-radius:20px;padding:4px 11px;margin-right:6px}
+.tiles{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px;margin:12px 0 28px}
+.tile{display:flex;align-items:flex-start;flex-direction:column;gap:2px;text-align:left;border-radius:18px;padding:18px;box-shadow:0 3px 9px #11172c05}
+.tile span{display:flex;align-items:center;width:100%;justify-content:space-between;margin-bottom:12px}
+.tile svg{width:37px;height:37px;background:#ffedf0;border-radius:12px;padding:8px;color:var(--red)}
+.tile b{font-size:26px;font-variant-numeric:tabular-nums}
+.tile strong{font-size:17px}
+.tile[data-a="page:6"] svg{background:#fff1dc;color:#94530e}
+.tile[data-a="page:2"] svg{background:#eceffc;color:#3c5083}
+.tile[data-a="page:5"] svg{background:#e5f5ee;color:#12654c}
+.hint{color:#576274;font-size:14px;margin:-7px 0 12px}
+h1,h2{letter-spacing:-.03em}
+.panel{box-shadow:0 2px 6px #11172c03}
+.state.due{background:#fff1dc;color:#854108}
+.state.busy{background:#eceffc;color:#344778}
+.state.closed{background:#e5f5ee;color:#12654c}
+dialog{overflow-x:hidden;overflow-y:auto;overflow-wrap:anywhere}
+dialog input[type=date]{max-width:100%;width:min(100%,15rem);appearance:none;-webkit-appearance:none;min-height:44px}
+dialog header h2,.tools>*,.row span{min-width:0;overflow-wrap:anywhere}
+.tools select{max-width:100%}
+button:focus-visible,a:focus-visible,input:focus-visible,select:focus-visible,summary:focus-visible{outline:3px solid #3c537a;outline-offset:2px}
+@media(max-width:1100px){.tiles{grid-template-columns:repeat(2,minmax(0,1fr));gap:11px}}
+@media(max-width:600px){
+ .tile{padding:14px;line-height:1.35}.tile strong{font-size:15px}.tile small{font-size:12px}.tile b{font-size:22px}
+ .tile span{margin-bottom:6px}.tiles{margin-bottom:21px}
+ .context{margin-bottom:14px}.title{margin:16px 0 13px}.title h1{font-size:23px}
+ nav button{max-width:100%;min-height:53px;font-size:clamp(10px,2.85vw,12px)}
+ article>.title:has(+ #view .tiles) button{font-size:0;gap:0;min-height:42px}
+ .tools button,.tools a{min-height:44px}
+ .tools:has([name=term]) label{flex:1 1 43%;max-width:100%;margin:1px 0}
+ .tools:has([name=term]) label:first-child{flex-basis:100%}
+}
