@@ -649,3 +649,6 @@ td .rowYears span{display:grid;place-items:center;width:22px;height:22px;border-
 .annual323.n0{color:#a84900}
 .annual323.n1{color:#185bb1}
 .annual323.n2{color:#067346}
+#sequence .seq>span,#availableStops .row>span:first-child{min-width:0;overflow-wrap:anywhere}
+#availableStops .row small,#sequence .seq small{line-height:1.55}
+#availableStops .row .end,#sequence .seq button{flex-shrink:0}
