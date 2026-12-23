@@ -624,3 +624,16 @@ dialog progress{accent-color:#ac1528}
 dialog:has(.compare32){width:min(94vw,800px)}
 .compare32{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
 @media(max-width:600px){dialog form>button.red{min-height:48px}#view .tiles{gap:9px}.info32 .tools>*{flex:1 1 auto}}
+dialog .years321{margin:12px 0 15px}
+dialog .years321 header{display:flex;position:static;justify-content:space-between;align-items:center;margin:0 0 6px;padding:0;border:0;gap:6px;flex-wrap:wrap}
+dialog .years321 header button{font-size:.8rem;color:#99132b;border:0;min-height:36px;padding:4px 2px;background:transparent;text-decoration:underline;text-underline-offset:3px}
+#years321{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:7px}
+#years321>small{grid-column:1/-1}
+#years321 .stamp321{display:flex;flex-direction:column;justify-content:flex-start;align-items:center;text-align:center;gap:5px;border:1px solid #e0e5ea;border-radius:13px;font-size:15px;line-height:1.2;color:#253044;background:#f8f9fb;padding:9px 2px;box-shadow:none;white-space:normal;min-width:0}
+#years321 .stamp321 span{font-weight:700;font-variant-numeric:tabular-nums}
+#years321 .stamp321 b{display:grid;place-items:center;width:30px;height:30px;border-radius:50%;font:700 19px/1 system-ui;background:#e4e9ef;color:#394857}
+#years321 .yes b{background:#087753;color:white}
+#years321 .no b{background:#b12439;color:white}
+#years321 .stamp321 small{color:#394857;font-size:11px;line-height:1.2;margin:0}
+#years321 button.stamp321{cursor:pointer;background:white;border-color:#c3cbd7;box-shadow:0 2px 3px #1622380b}
+#years321 button.stamp321:is(:hover,:focus-visible){outline:2px solid #ac1528;outline-offset:1px}
