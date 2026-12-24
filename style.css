@@ -682,3 +682,5 @@ td .rowYears span{display:grid;place-items:center;width:22px;height:22px;border-
 #query36{max-width:420px;margin-bottom:12px}#card36 summary{font-weight:650;cursor:pointer}
 [hidden]{display:none!important}
 @media(max-width:760px){nav [data-a="page:12"]{display:none}.line36 .tools{gap:5px}.day36 .tools button{font-size:13px;padding:8px}}
+#list37 .selectrow{display:flex;align-items:center;gap:8px}#list37 .row{flex:1;min-width:0}#list37 .check{width:auto}#search37{max-width:480px;margin-bottom:12px}
+#view>.pills{flex-wrap:wrap}
