@@ -671,3 +671,6 @@ td .rowYears span{display:grid;place-items:center;width:22px;height:22px;border-
 #refRights34 .check{margin:0;padding:7px 0}
 #refRights34>.check{border-top:1px solid var(--line);padding-top:12px}
 @media(max-width:365px){nav:has(button:nth-child(6)) button{font-size:10px}}
+#assignment341 small{display:block;margin-top:4px;line-height:1.55}
+.verified35{color:#12654e}.check35{color:#994307}
+#assignment341 .confirm35{font-size:13px;min-height:34px;padding:5px 9px;margin:3px 0;color:#11634d}
