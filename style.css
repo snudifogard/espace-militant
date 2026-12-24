@@ -674,3 +674,11 @@ td .rowYears span{display:grid;place-items:center;width:22px;height:22px;border-
 #assignment341 small{display:block;margin-top:4px;line-height:1.55}
 .verified35{color:#12654e}.check35{color:#994307}
 #assignment341 .confirm35{font-size:13px;min-height:34px;padding:5px 9px;margin:3px 0;color:#11634d}
+.course36,.line36,.day36{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap}
+.course36 p,.line36 p{margin:5px 0}.line36>div{flex:1 1 300px;min-width:0;overflow-wrap:anywhere}
+.day36{padding:5px 0;border-bottom:1px solid #e6e9ed;font-weight:600}
+.day36 .tools{margin:0}.day36 button{padding:7px 10px}.day36 .pick36{background:#176651;color:white;border-color:#176651}
+.day36 .pick36:nth-child(2){background:#a50e29;border-color:#a50e29}.day36 .pick36:nth-child(3){background:#71501f;border-color:#71501f}
+#query36{max-width:420px;margin-bottom:12px}#card36 summary{font-weight:650;cursor:pointer}
+[hidden]{display:none!important}
+@media(max-width:760px){nav [data-a="page:12"]{display:none}.line36 .tools{gap:5px}.day36 .tools button{font-size:13px;padding:8px}}
