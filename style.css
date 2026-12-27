@@ -715,3 +715,12 @@ td .rowYears span{display:grid;place-items:center;width:22px;height:22px;border-
 .menu371 summary,.menu371 .link371,.account371{gap:7px;padding:11px}
 .account371 button{font-size:13px;padding:10px 8px}
 }
+[hidden]{display:none!important}
+.filters39{margin-block:8px}
+.chip39{background:#ffedef;color:#8e1026;white-space:normal;overflow-wrap:anywhere;max-width:100%;font-size:13px;padding:5px 10px}
+.met39{display:flex;align-items:center;gap:4px;justify-content:space-between;flex-wrap:wrap;border-bottom:1px solid #eee;padding:5px 0}
+.met39 button{font-size:13px;padding:6px;color:#a71028}
+#detail39{max-width:min(94vw,530px);width:94vw;max-height:88dvh;overflow-y:auto;box-sizing:border-box}
+#detail39 *{max-width:100%;min-width:0;box-sizing:border-box}
+#list39{max-height:42dvh;overflow:auto}
+@media(max-width:900px){.context .training39{margin-left:auto;font-size:14px;min-height:42px;padding:8px}.context:has(.training39){flex-wrap:wrap}}
